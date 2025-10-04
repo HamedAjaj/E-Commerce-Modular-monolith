@@ -1,4 +1,5 @@
-﻿using AlHamed.Catalog.Application.Dependency;
+﻿
+using AlHamed.Catalog.Application.Dependency;
 using AlHamed.Catalog.Infrastructure.Dependency;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;

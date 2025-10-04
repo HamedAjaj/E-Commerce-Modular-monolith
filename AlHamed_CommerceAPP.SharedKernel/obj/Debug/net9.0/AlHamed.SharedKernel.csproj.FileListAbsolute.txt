@@ -1,0 +1,15 @@
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\bin\Debug\net9.0\AlHamed.SharedKernel.deps.json
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\bin\Debug\net9.0\AlHamed.SharedKernel.runtimeconfig.json
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\bin\Debug\net9.0\AlHamed.SharedKernel.dll
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\bin\Debug\net9.0\AlHamed.SharedKernel.pdb
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\AlHamed.SharedKernel.csproj.AssemblyReference.cache
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\AlHamed.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\AlHamed.SharedKernel.AssemblyInfoInputs.cache
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\AlHamed.SharedKernel.AssemblyInfo.cs
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\AlHamed.SharedKernel.csproj.CoreCompileInputs.cache
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\AlHamed.SharedKernel.dll
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\refint\AlHamed.SharedKernel.dll
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\AlHamed.SharedKernel.pdb
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\AlHamed.SharedKernel.genruntimeconfig.cache
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\ref\AlHamed.SharedKernel.dll
+D:\Modular Monolith\AlHamed_CommerceAPP.SharedKernel\obj\Debug\net9.0\AlHamed.SharedKernel.sourcelink.json

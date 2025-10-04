@@ -1,0 +1,12 @@
+D:\Modular Monolith\AlHamed.Customers.Domain\bin\Debug\net9.0\AlHamed.Customers.Domain.deps.json
+D:\Modular Monolith\AlHamed.Customers.Domain\bin\Debug\net9.0\AlHamed.Customers.Domain.dll
+D:\Modular Monolith\AlHamed.Customers.Domain\bin\Debug\net9.0\AlHamed.Customers.Domain.pdb
+D:\Modular Monolith\AlHamed.Customers.Domain\obj\Debug\net9.0\AlHamed.Customers.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modular Monolith\AlHamed.Customers.Domain\obj\Debug\net9.0\AlHamed.Customers.Domain.AssemblyInfoInputs.cache
+D:\Modular Monolith\AlHamed.Customers.Domain\obj\Debug\net9.0\AlHamed.Customers.Domain.AssemblyInfo.cs
+D:\Modular Monolith\AlHamed.Customers.Domain\obj\Debug\net9.0\AlHamed.Customers.Domain.csproj.CoreCompileInputs.cache
+D:\Modular Monolith\AlHamed.Customers.Domain\obj\Debug\net9.0\AlHamed.Customers.Domain.dll
+D:\Modular Monolith\AlHamed.Customers.Domain\obj\Debug\net9.0\refint\AlHamed.Customers.Domain.dll
+D:\Modular Monolith\AlHamed.Customers.Domain\obj\Debug\net9.0\AlHamed.Customers.Domain.pdb
+D:\Modular Monolith\AlHamed.Customers.Domain\obj\Debug\net9.0\ref\AlHamed.Customers.Domain.dll
+D:\Modular Monolith\AlHamed.Customers.Domain\obj\Debug\net9.0\AlHamed.Customers.Domain.sourcelink.json

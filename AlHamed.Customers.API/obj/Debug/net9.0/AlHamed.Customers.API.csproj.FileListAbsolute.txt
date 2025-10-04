@@ -1,0 +1,12 @@
+D:\Modular Monolith\AlHamed.Customers.API\bin\Debug\net9.0\AlHamed.Customers.API.deps.json
+D:\Modular Monolith\AlHamed.Customers.API\bin\Debug\net9.0\AlHamed.Customers.API.dll
+D:\Modular Monolith\AlHamed.Customers.API\bin\Debug\net9.0\AlHamed.Customers.API.pdb
+D:\Modular Monolith\AlHamed.Customers.API\obj\Debug\net9.0\AlHamed.Customers.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modular Monolith\AlHamed.Customers.API\obj\Debug\net9.0\AlHamed.Customers.API.AssemblyInfoInputs.cache
+D:\Modular Monolith\AlHamed.Customers.API\obj\Debug\net9.0\AlHamed.Customers.API.AssemblyInfo.cs
+D:\Modular Monolith\AlHamed.Customers.API\obj\Debug\net9.0\AlHamed.Customers.API.csproj.CoreCompileInputs.cache
+D:\Modular Monolith\AlHamed.Customers.API\obj\Debug\net9.0\AlHamed.Customers.API.dll
+D:\Modular Monolith\AlHamed.Customers.API\obj\Debug\net9.0\refint\AlHamed.Customers.API.dll
+D:\Modular Monolith\AlHamed.Customers.API\obj\Debug\net9.0\AlHamed.Customers.API.pdb
+D:\Modular Monolith\AlHamed.Customers.API\obj\Debug\net9.0\ref\AlHamed.Customers.API.dll
+D:\Modular Monolith\AlHamed.Customers.API\obj\Debug\net9.0\AlHamed.Customers.API.sourcelink.json

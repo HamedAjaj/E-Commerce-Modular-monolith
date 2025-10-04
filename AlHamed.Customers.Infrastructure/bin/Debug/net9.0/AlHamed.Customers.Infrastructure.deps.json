@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "AlHamed.Customers.Infrastructure/1.0.0": {
+        "runtime": {
+          "AlHamed.Customers.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AlHamed.Customers.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

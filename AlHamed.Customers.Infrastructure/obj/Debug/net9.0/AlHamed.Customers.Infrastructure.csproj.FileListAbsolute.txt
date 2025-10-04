@@ -1,0 +1,12 @@
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\bin\Debug\net9.0\AlHamed.Customers.Infrastructure.deps.json
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\bin\Debug\net9.0\AlHamed.Customers.Infrastructure.dll
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\bin\Debug\net9.0\AlHamed.Customers.Infrastructure.pdb
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\obj\Debug\net9.0\AlHamed.Customers.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\obj\Debug\net9.0\AlHamed.Customers.Infrastructure.AssemblyInfoInputs.cache
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\obj\Debug\net9.0\AlHamed.Customers.Infrastructure.AssemblyInfo.cs
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\obj\Debug\net9.0\AlHamed.Customers.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\obj\Debug\net9.0\AlHamed.Customers.Infrastructure.dll
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\obj\Debug\net9.0\refint\AlHamed.Customers.Infrastructure.dll
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\obj\Debug\net9.0\AlHamed.Customers.Infrastructure.pdb
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\obj\Debug\net9.0\ref\AlHamed.Customers.Infrastructure.dll
+D:\Modular Monolith\AlHamed.Customers.Infrastructure\obj\Debug\net9.0\AlHamed.Customers.Infrastructure.sourcelink.json

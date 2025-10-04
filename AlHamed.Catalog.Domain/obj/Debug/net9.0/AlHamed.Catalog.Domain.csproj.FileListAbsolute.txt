@@ -1,0 +1,16 @@
+D:\Modular Monolith\AlHamed.Catalog.Domain\bin\Debug\net9.0\AlHamed.Catalog.Domain.deps.json
+D:\Modular Monolith\AlHamed.Catalog.Domain\bin\Debug\net9.0\AlHamed.Catalog.Domain.dll
+D:\Modular Monolith\AlHamed.Catalog.Domain\bin\Debug\net9.0\AlHamed.Catalog.Domain.pdb
+D:\Modular Monolith\AlHamed.Catalog.Domain\bin\Debug\net9.0\AlHamed.SharedKernel.dll
+D:\Modular Monolith\AlHamed.Catalog.Domain\bin\Debug\net9.0\AlHamed.SharedKernel.pdb
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\AlHamed.Catalog.Domain.csproj.AssemblyReference.cache
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\AlHamed.Catalog.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\AlHamed.Catalog.Domain.AssemblyInfoInputs.cache
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\AlHamed.Catalog.Domain.AssemblyInfo.cs
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\AlHamed.Catalog.Domain.csproj.CoreCompileInputs.cache
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\AlHamed..03712D42.Up2Date
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\AlHamed.Catalog.Domain.dll
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\refint\AlHamed.Catalog.Domain.dll
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\AlHamed.Catalog.Domain.pdb
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\ref\AlHamed.Catalog.Domain.dll
+D:\Modular Monolith\AlHamed.Catalog.Domain\obj\Debug\net9.0\AlHamed.Catalog.Domain.sourcelink.json

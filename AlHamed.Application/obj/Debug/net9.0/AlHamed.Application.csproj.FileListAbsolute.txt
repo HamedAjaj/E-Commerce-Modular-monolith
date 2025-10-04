@@ -1,0 +1,11 @@
+D:\Modular Monolith\AlHamed.Application\bin\Debug\net9.0\AlHamed.Application.deps.json
+D:\Modular Monolith\AlHamed.Application\bin\Debug\net9.0\AlHamed.Application.dll
+D:\Modular Monolith\AlHamed.Application\bin\Debug\net9.0\AlHamed.Application.pdb
+D:\Modular Monolith\AlHamed.Application\obj\Debug\net9.0\AlHamed.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modular Monolith\AlHamed.Application\obj\Debug\net9.0\AlHamed.Application.AssemblyInfoInputs.cache
+D:\Modular Monolith\AlHamed.Application\obj\Debug\net9.0\AlHamed.Application.AssemblyInfo.cs
+D:\Modular Monolith\AlHamed.Application\obj\Debug\net9.0\AlHamed.Application.csproj.CoreCompileInputs.cache
+D:\Modular Monolith\AlHamed.Application\obj\Debug\net9.0\AlHamed.Application.dll
+D:\Modular Monolith\AlHamed.Application\obj\Debug\net9.0\refint\AlHamed.Application.dll
+D:\Modular Monolith\AlHamed.Application\obj\Debug\net9.0\AlHamed.Application.pdb
+D:\Modular Monolith\AlHamed.Application\obj\Debug\net9.0\ref\AlHamed.Application.dll

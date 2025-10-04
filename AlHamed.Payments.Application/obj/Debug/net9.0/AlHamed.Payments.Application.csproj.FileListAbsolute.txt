@@ -1,0 +1,12 @@
+D:\Modular Monolith\AlHamed.Payments.Application\bin\Debug\net9.0\AlHamed.Payments.Application.deps.json
+D:\Modular Monolith\AlHamed.Payments.Application\bin\Debug\net9.0\AlHamed.Payments.Application.dll
+D:\Modular Monolith\AlHamed.Payments.Application\bin\Debug\net9.0\AlHamed.Payments.Application.pdb
+D:\Modular Monolith\AlHamed.Payments.Application\obj\Debug\net9.0\AlHamed.Payments.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modular Monolith\AlHamed.Payments.Application\obj\Debug\net9.0\AlHamed.Payments.Application.AssemblyInfoInputs.cache
+D:\Modular Monolith\AlHamed.Payments.Application\obj\Debug\net9.0\AlHamed.Payments.Application.AssemblyInfo.cs
+D:\Modular Monolith\AlHamed.Payments.Application\obj\Debug\net9.0\AlHamed.Payments.Application.csproj.CoreCompileInputs.cache
+D:\Modular Monolith\AlHamed.Payments.Application\obj\Debug\net9.0\AlHamed.Payments.Application.dll
+D:\Modular Monolith\AlHamed.Payments.Application\obj\Debug\net9.0\refint\AlHamed.Payments.Application.dll
+D:\Modular Monolith\AlHamed.Payments.Application\obj\Debug\net9.0\AlHamed.Payments.Application.pdb
+D:\Modular Monolith\AlHamed.Payments.Application\obj\Debug\net9.0\ref\AlHamed.Payments.Application.dll
+D:\Modular Monolith\AlHamed.Payments.Application\obj\Debug\net9.0\AlHamed.Payments.Application.sourcelink.json
