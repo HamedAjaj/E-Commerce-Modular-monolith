@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlHamed.Orders.Application\AlHamed.Orders.Application.csproj" />
+    <ProjectReference Include="..\AlHamed.Orders.Infrastructure\AlHamed.Orders.Infrastructure.csproj" />
+    <ProjectReference Include="..\AlHamed_CommerceAPP.SharedKernel\AlHamed.SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>

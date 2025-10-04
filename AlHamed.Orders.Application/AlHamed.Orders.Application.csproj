@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlHamed.Orders.Domain\AlHamed.Orders.Domain.csproj" />
+    <ProjectReference Include="..\AlHamed_CommerceAPP.SharedKernel\AlHamed.SharedKernel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Queries\Model\" />
+    <Folder Include="Queries\Handler\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlHamed.Inventory.Application\AlHamed.Inventory.Application.csproj" />
+    <ProjectReference Include="..\AlHamed.Inventory.Infrastructure\AlHamed.Inventory.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
