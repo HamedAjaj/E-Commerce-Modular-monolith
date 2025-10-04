@@ -1,3 +1,5 @@
+using AlHamed.Catalog.API.Dependency;
+using AlHamed.Catalog.Infrastructure;
 using AlHamed.Inventory.API.Dpendencies;
 using AlHamed.Inventory.Infrastructure;
 using AlHamed.Orders.API.Dependency;
@@ -19,6 +21,7 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddSharedKernelDependancies();
 builder.Services.AddOrdersModule(builder.Configuration);
 builder.Services.AddInventoryModule(builder.Configuration);
+builder.Services.AddCatalogModule (builder.Configuration);
 
 var app = builder.Build();
 
@@ -33,8 +36,8 @@ using (var scope = app.Services.CreateScope())
     var inventoryDb = services.GetRequiredService<InventoryDbContext>();
     inventoryDb.Database.Migrate();
 
-    //var catalogDb = services.GetRequiredService<CatalogDbContext>();
-    //catalogDb.Database.Migrate();
+    var catalogDb = services.GetRequiredService<CatalogDbContext>();
+    catalogDb.Database.Migrate();
 }
 
 
