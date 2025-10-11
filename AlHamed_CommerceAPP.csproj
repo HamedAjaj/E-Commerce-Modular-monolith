@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.7" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.9">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlHamed.Catalog.API\AlHamed.Catalog.API.csproj" />
+    <ProjectReference Include="..\AlHamed.Catalog.Infrastructure\AlHamed.Catalog.Infrastructure.csproj" />
+    <ProjectReference Include="..\AlHamed.Inventory.API\AlHamed.Inventory.API.csproj" />
+    <ProjectReference Include="..\AlHamed.Orders.API\AlHamed.Orders.API.csproj" />
+    <ProjectReference Include="..\AlHamed_CommerceAPP.SharedKernel\AlHamed.SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>
